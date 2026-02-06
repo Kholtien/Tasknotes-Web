@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd $CLAUDE_PROJECT_DIR && npm install 2>&1 | tail -5"
+          }
+        ]
+      }
+    ]
+  }
+}
